@@ -45,7 +45,7 @@ export async function executeTool(
   const start = Date.now();
 
   return new Promise<ToolResult>((resolve) => {
-    const child = execFile(
+    execFile(
       loadedSpec.resolvedBinaryPath,
       args,
       { timeout, maxBuffer },
@@ -61,8 +61,6 @@ export async function executeTool(
         });
       },
     );
-    // Ensure timeout is treated correctly
-    void child;
   });
 }
 
