@@ -1,7 +1,6 @@
 onlyBuiltDependencies:
   - esbuild
 
-overrides:
-  fast-uri: ^3.1.2
-  hono: ^4.12.14
-  vite: ^8.0.5
+# Only resolve versions published at least 7 days ago (value in minutes), so a
+# compromised or broken release has time to be caught and yanked first.
+minimumReleaseAge: 10080

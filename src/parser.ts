@@ -21,8 +21,7 @@ export function parseOutput(stdout: string, outputDef: OutputDef): ToolContent {
     case 'text':
       return parseText(stdout, outputDef.successPattern);
     default: {
-      const _exhaustive: never = outputDef.format;
-      void _exhaustive;
+      outputDef.format satisfies never;
       return { type: 'text', text: stdout };
     }
   }

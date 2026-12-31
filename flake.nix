@@ -24,8 +24,8 @@
           # Bump whenever pnpm-lock.yaml changes. The nix CI job catches drift.
           pnpmDeps = pkgs.fetchPnpmDeps {
             inherit (finalAttrs) pname version src;
-            fetcherVersion = 2;
-            hash = "sha256-wd6ljcyXNcfdL8mR9g+pF719hTqFoTbZKtSr8JkIx50=";
+            fetcherVersion = 5;
+            hash = "sha256-2l+tmBrgWdnc26rXKbeJSWuLvPr8Mtto3TfNg4BoTW4=";
           };
 
           nativeBuildInputs = [
